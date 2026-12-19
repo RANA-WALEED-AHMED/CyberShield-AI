@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Futuristic Cybersecurity Palette -->
+    <color name="cs_navy_deep">#070D19</color>
+    <color name="cs_charcoal_surface">#0F172A</color>
+    <color name="cs_card_dark">#162033</color>
+    <color name="cs_card_elevated">#1E293B</color>
+    <color name="cs_border_subtle">#26354D</color>
+
+    <color name="cs_electric_blue">#2563EB</color>
+    <color name="cs_cyan_accent">#00E5FF</color>
+    <color name="cs_cyan_soft">#38BDF8</color>
+    <color name="cs_teal_glow">#06B6D4</color>
+
+    <!-- Status Semantic Colors -->
+    <color name="cs_safe_green">#10B981</color>
+    <color name="cs_warning_amber">#F59E0B</color>
+    <color name="cs_danger_red">#EF4444</color>
+    <color name="cs_unknown_slate">#94A3B8</color>
+
+    <!-- Light Theme Surface Tokens -->
+    <color name="cs_light_bg">#F1F5F9</color>
+    <color name="cs_light_surface">#FFFFFF</color>
+    <color name="cs_light_card">#FFFFFF</color>
+    <color name="cs_light_border">#CBD5E1</color>
+
+    <!-- Adaptive Theme Semantic Colors (overridden in values-night) -->
+    <color name="cs_bg_primary">#F1F5F9</color>
+    <color name="cs_bg_surface">#FFFFFF</color>
+    <color name="cs_bg_card">#FFFFFF</color>
+    <color name="cs_bg_input">#E2E8F0</color>
+    <color name="cs_stroke">#CBD5E1</color>
+    <color name="cs_text_primary">#0F172A</color>
+    <color name="cs_text_secondary">#475569</color>
+    <color name="cs_text_on_accent">#FFFFFF</color>
+    <color name="cs_bottom_nav_bg">#FFFFFF</color>
+    <color name="cs_chat_ai_bg">#E2E8F0</color>
+    <color name="cs_chat_user_bg">#1D4ED8</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CyberShieldAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cs_electric_blue</item>
+        <item name="colorOnPrimary">@color/cs_text_on_accent</item>
+        <item name="colorSecondary">@color/cs_cyan_accent</item>
+        <item name="colorOnSecondary">@color/cs_navy_deep</item>
+        <item name="android:colorBackground">@color/cs_bg_primary</item>
+        <item name="colorSurface">@color/cs_bg_surface</item>
+        <item name="colorOnSurface">@color/cs_text_primary</item>
+        <item name="android:statusBarColor">@color/cs_bg_primary</item>
+        <item name="android:navigationBarColor">@color/cs_bottom_nav_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.CyberShieldAI.Splash" parent="Theme.CyberShieldAI">
+        <item name="android:statusBarColor">@color/cs_navy_deep</item>
+        <item name="android:navigationBarColor">@color/cs_navy_deep</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CyberShield AI</string>
+    <string name="app_tagline">Your Personal Cybersecurity Guardian</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_assistant">AI Chat</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_defense">Defense</string>
+    <string name="nav_academy">Academy</string>
+    <string name="demo_badge">DEMO / LOCAL MODE</string>
+    <string name="disclaimer_never_guarantee">Note: Zero detections never guarantee a URL, message, or file is 100% safe.</string>
+</resources>
